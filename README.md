@@ -18,7 +18,7 @@ The plugin has no configuration — installed and active means "All tables" is t
 
 | | |
 |---|---|
-| SAP Customer Checkout | 2.0 FP21, cloud edition 3.0 FP2502–FP2602 |
+| SAP Customer Checkout | 2.0 FP21, cloud edition 3.0 FP2502–FP2607 |
 | Java | 17 |
 
 The supported feature packs are declared in the jar manifest (`cashDeskVersions`); the POS plugin manager ignores plugins that do not list its own version.
