@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>dev.baust.showalltables</groupId>
     <artifactId>show-all-tables-plugin</artifactId>
-    <version>1.1.0-SNAPSHOT</version>
+    <version>1.2.0-SNAPSHOT</version>
     <name>show-all-tables-plugin</name>
     <description>SAP Customer Checkout plugin that makes "All tables" the default table overview view instead of "My tables"</description>
     <licenses>
@@ -17,7 +17,7 @@
     </licenses>
     <properties>
         <sap.scco.pluginClass>dev.baust.showalltables.ShowAllTablesPlugin</sap.scco.pluginClass>
-        <sap.scco.POSVersions>2.0 FP21, 3.0 FP2502, 3.0 FP2503, 3.0 FP2601, 3.0 FP2602, n/a</sap.scco.POSVersions>
+        <sap.scco.POSVersions>2.0 FP21, 3.0 FP2502, 3.0 FP2503, 3.0 FP2601, 3.0 FP2602, 3.0 FP2607, n/a</sap.scco.POSVersions>
         <version.ENV>3.2602.4</version.ENV>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
